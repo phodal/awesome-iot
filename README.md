@@ -515,6 +515,7 @@ for embedded systems (IoT in mind).
 * **[libimobiledevice ★ 8375 ⧗ 0](https://github.com/libimobiledevice/libimobiledevice)** - A library to communicate with services of Apple iOS devices using native protocols.
 * **[MeQ ★ 3961 ⧗ 1](https://github.com/teamsaas/meq)** - is a real-time communication service for connecting online devices.
 * [NLTP](https://github.com/indian-aman/NLTP-Arduino) - Open-source wireless transport protocol in C99 (Arduino/ESP32/ESP8266), Python, JS, and Java combining X25519, ChaCha20-Poly1305 AEAD, LZ4 compression, and systematic GF(2^8) Cauchy FEC for lossy IoT links.
+* [NET](https://github.com/ai-2070/net) - Latency-first, end-to-end encrypted mesh protocol where every device is an equal node, with capability discovery, typed RPC, event streams and NAT traversal; Rust core with TypeScript, Python, Go and C SDKs.
 
 
 ### Modbus
