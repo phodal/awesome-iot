@@ -582,6 +582,8 @@ for embedded systems (IoT in mind).
 * [LibreDB Studio](https://github.com/libredb/libredb-studio) - Open source web database IDE that also reads industrial and IoT sources, read-only: MQTT 5.0 topic trees, Sparkplug B namespaces, OPC UA address spaces, Modbus TCP registers, MTConnect agents and SNMP devices.
 * [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Infers a USB gadget's protocol from a vendor-app capture and generates a pyusb driver.
 
+* [SerialSpan ★ 1 ⧗ 5](https://github.com/eleree/SerialSpan) - Self-hosted browser-based remote serial debugging for embedded teams, with local approval and opportunistic WebRTC direct transport plus server relay fallback.
+
 ## Voice
 
 * [chelexa ★ 4 ⧗ 25](https://github.com/chelexa/chelexa) - Natural voice recognition IoT cloud chess solution via the Amazon Echo platform.
