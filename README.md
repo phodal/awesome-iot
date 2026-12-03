@@ -258,6 +258,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [Zelos](https://zeloscloud.io) - Data platform for hardware systems. Desktop app to connect hardware, stream live data, and analyze traces. Free for macOS, Windows, and Linux.
 * [ThingBoot](https://github.com/ThingBoot) - AI + physical world open IoT ecosystem: free device SDKs for ESP-IDF/Arduino/STM32 with MQTT, OTA and Mesh support, a self-hostable cloud platform, and MCP-native AI device control (natural language to real devices). [(Docs)](https://thingboot.com)
 * [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA and industrial monitoring in a single Rust binary: Modbus TCP, OPC UA, S7, EtherNet/IP, DNP3 and BACnet/IP drivers, embedded MQTT broker, SQLite historian, dashboards and alarms.
+* [Pinscope](https://github.com/pinscope-dev/pinscope-esp) - Remote access, logs, crash reports (decoded on ESP32, Zephyr and Pico 2 W), OTA updates in waves and firmware CVE tracking for ESP32, Zephyr, Pico 2 W, ESP8266 and Linux devices.
 
 ## IoT Clouds
 
