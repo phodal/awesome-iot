@@ -258,6 +258,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [Zelos](https://zeloscloud.io) - Data platform for hardware systems. Desktop app to connect hardware, stream live data, and analyze traces. Free for macOS, Windows, and Linux.
 * [ThingBoot](https://github.com/ThingBoot) - AI + physical world open IoT ecosystem: free device SDKs for ESP-IDF/Arduino/STM32 with MQTT, OTA and Mesh support, a self-hostable cloud platform, and MCP-native AI device control (natural language to real devices). [(Docs)](https://thingboot.com)
 * [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA and industrial monitoring in a single Rust binary: Modbus TCP, OPC UA, S7, EtherNet/IP, DNP3 and BACnet/IP drivers, embedded MQTT broker, SQLite historian, dashboards and alarms.
+* [Pinscope](https://pinscope.dev/) - Hosted IoT fleet monitoring and remote access, with device logs, crash reports, and OTA updates. Features and availability vary by device.
 
 ## IoT Clouds
 
@@ -581,6 +582,7 @@ for embedded systems (IoT in mind).
 * [Easy BACnet](https://easybacnet.com/) - Free Android app for discovering, reading and writing BACnet/IP devices on building networks. The website also hosts free BACnet points lists for 122 HVAC devices.
 * [LibreDB Studio](https://github.com/libredb/libredb-studio) - Open source web database IDE that also reads industrial and IoT sources, read-only: MQTT 5.0 topic trees, Sparkplug B namespaces, OPC UA address spaces, Modbus TCP registers, MTConnect agents and SNMP devices.
 * [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Infers a USB gadget's protocol from a vendor-app capture and generates a pyusb driver.
+* [SerialSpan](https://github.com/eleree/SerialSpan) - Self-hosted, browser-based remote serial debugging for trusted networks (beta), with host approval, server relay, and experimental WebRTC direct transport.
 
 ## Voice
 
@@ -655,6 +657,7 @@ for embedded systems (IoT in mind).
 * **[awesome-mqtt ★ 2416 ⧗ 0](https://github.com/hobbyquaker/awesome-mqtt)** - Curated list of MQTT related stuff.
 * [Awesome Reverse-Engineered](https://github.com/alexgaoth/awesome-reverse-engineered) - Index of 16,800+ open-source projects built by reverse engineering closed devices, protocols, apps and file formats, with 3,000+ device and IoT entries and 800+ that mention Home Assistant.
 * [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual guide linking connected-robot hardware, components, and robotics software.
+* [cobuild.sh](https://cobuild.sh/) - Catalog of third-party open-source mods, apps, and firmware for consumer devices, with model compatibility details and owner-reported installation results.
 
 ### Tutorial
 * [100 Days 100 IoT Projects](https://github.com/kritishmohapatra/100_Days_100_IoT_Projects) - A 100-day challenge building real-world IoT projects with MicroPython on ESP32, ESP8266 and Raspberry Pi Pico 2W. Step-by-step documented with wiring diagrams and code for beginners.
