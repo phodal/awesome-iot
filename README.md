@@ -681,7 +681,7 @@ for embedded systems (IoT in mind).
 ## Analytics
 
 * [Bistro ★ 8 ⧗ 0](https://github.com/asavinov/bistro) - light-weight batch and stream analytics engine which radically changes the way data is processed. Bistro relies on a novel column-oriented data model and is intended for IoT applications and data processing at the edge.
-* **[NetData ★ 81814 ⧗ 0](https://github.com/firehol/netdata)** - is a system for distributed real-time performance and health monitoring.
+* **[Netdata ★ 81814 ⧗ 0](https://github.com/netdata/netdata)** - Distributed observability that runs the same agent on servers, IoT devices and edge gateways, with per-second metrics, logs, alerts and machine learning anomaly detection.
 * **[Piwik ★ 22088 ⧗ 0](https://github.com/piwik/piwik)** - Piwik is the leading Free/Libre open analytics platform.
 * [Samsara ★ 148 ⧗ 1](https://github.com/samsara/samsara) - is a real-time analytics platform.
 
