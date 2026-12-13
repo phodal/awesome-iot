@@ -584,6 +584,8 @@ for embedded systems (IoT in mind).
 * [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Infers a USB gadget's protocol from a vendor-app capture and generates a pyusb driver.
 * [SerialSpan](https://github.com/eleree/SerialSpan) - Self-hosted, browser-based remote serial debugging for trusted networks (beta), with host approval, server relay, and experimental WebRTC direct transport.
 
+* [SerialSpan ★ 1 ⧗ 5](https://github.com/eleree/SerialSpan) - Self-hosted browser-based remote serial debugging for embedded teams, with local approval and opportunistic WebRTC direct transport plus server relay fallback.
+
 ## Voice
 
 * [chelexa ★ 4 ⧗ 25](https://github.com/chelexa/chelexa) - Natural voice recognition IoT cloud chess solution via the Amazon Echo platform.
