@@ -390,6 +390,7 @@ Layered architecture of JTAG interface and TAP support
 * **[AirSim ★ 18663 ⧗ 1](https://github.com/Microsoft/AirSim)** -  is a simulator for drones (and soon other vehicles) built on Unreal Engine.
 * **[artoo ★ 1537 ⧗ 0](https://github.com/hybridgroup/artoo)** - Ruby framework for robotics and the Internet of Things.
 * **[hubot ★ 16797 ⧗ 0](https://github.com/github/hubot)** - A customizable life embetterment robot.
+* [unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) - Zero-dependency Python mission planner, 2D/3D hazardous-zone geofence guard, thermal/gauge/gas inspection schema validator, and fail-closed replay CLI for industrial quadruped robots (Unitree B2/B2-Ex/As2-W/Go2-W).
 
 ## Others
 
