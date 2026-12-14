@@ -658,6 +658,7 @@ for embedded systems (IoT in mind).
 * [Awesome Reverse-Engineered](https://github.com/alexgaoth/awesome-reverse-engineered) - Index of 16,800+ open-source projects built by reverse engineering closed devices, protocols, apps and file formats, with 3,000+ device and IoT entries and 800+ that mention Home Assistant.
 * [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual guide linking connected-robot hardware, components, and robotics software.
 * [cobuild.sh](https://cobuild.sh/) - Catalog of third-party open-source mods, apps, and firmware for consumer devices, with model compatibility details and owner-reported installation results.
+* [EU C&I BESS Grid Reference](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference) - Open European commercial battery energy storage grid compliance datasets (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026/ADR classifications, and inverter-battery compatibility matrices.
 
 ### Tutorial
 * [100 Days 100 IoT Projects](https://github.com/kritishmohapatra/100_Days_100_IoT_Projects) - A 100-day challenge building real-world IoT projects with MicroPython on ESP32, ESP8266 and Raspberry Pi Pico 2W. Step-by-step documented with wiring diagrams and code for beginners.
