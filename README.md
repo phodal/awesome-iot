@@ -354,6 +354,7 @@ Layered architecture of JTAG interface and TAP support
 * [Raspberry Pi](https://www.raspberrypi.org/) - a tiny and affordable computer that you can use to learn programming through fun, practical projects
 * [Rinho Telematics](https://rinho.com.ar/en) - ESP32-based GPS trackers with native CAN Bus (J1939/FMS), WiFi fallback when cellular coverage is unavailable, and BLE 5.0 sensors. Compatible with Traccar and Wialon.
 * [SquareWear](http://rayshobby.net/sqrwear/) - An Open-Source Arduino-based Wearable Microcontroller
+* [stm32-smart-water-quality-monitor](https://github.com/Thanksgiver233/stm32-smart-water-quality-monitor) - STM32F103 + ESP8266 四参数水质监测（水温/浊度/pH/TDS），含立创 EDA PCB、Keil 固件与实测数据，MIT 协议。
 * [Tessel](https://tessel.io/) - Tessel is a completely open source and community-driven IoT and robotics development. platform.
 * [Wemos](http://www.wemos.cc) - Very-cheap firmware based on ESP8266 wifi-soc.
 * [Widora ★ 173 ⧗ 21](https://github.com/widora/openwrt_widora) - Widora is open source WiFi development hardware prototype with sound card based on MT7688A running [OpenWrt](https://github.com/openwrt/openwrt).
