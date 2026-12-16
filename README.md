@@ -380,6 +380,7 @@ Layered architecture of JTAG interface and TAP support
 * [Animara Free Sampler](https://github.com/animaraicons/animara-free-sampler) - MIT licensed animated SVG device icons for Home Assistant dashboards that follow each device's real state (fan spins, kettle boils), installable as a HACS custom repository.
 * [Xiaomi Vacuum](https://github.com/matteocelani/xiaomi-vacuum) - Home Assistant custom integration for Xiaomi robot vacuums, forked from Tasshack/dreame-vacuum.
 * [Tapo](https://github.com/mihai-dinculescu/tapo) - Rust API, Python API, and MCP Server for TP-Link Tapo smart devices.
+* [Home Twin](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home in Home Assistant, drawn over a photo of the plan or read from it by AI, with lights, doors, curtains, climate and sensors shown live where they are.
 
 ## IDE
 
