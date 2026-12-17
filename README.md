@@ -666,6 +666,7 @@ for embedded systems (IoT in mind).
 * [TutorialSearch](https://tutorialsearch.io/browse/programming-languages/iot-systems) - Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
 * [Unpacking the Internet of Things](https://www.udemy.com/unpacking-the-internet-of-things/learn/v4/overview) - Shows use cases to help to identify possible potential for enterprise specific products.
 * [Arduino, RaspberryPi and MQTT](https://github.com/sofianinho/training/tree/master/iot) - Builds an end to end IoT application that ties together several aspects of the MQTT protocol.
+* [RFID Reader Acceptance Record](https://github.com/aidcgo/rfid-handheld-sled-integration-index/blob/main/docs/acceptance-record.md) - Provides a blank test log for normal reads, connection loss, recovery and duplicate handling.
 
 ## Edge
 
