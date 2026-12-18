@@ -511,7 +511,7 @@ for embedded systems (IoT in mind).
 
 * **[OpenThread ★ 4075 ⧗ 2](https://github.com/openthread/openthread)** - OpenThread is an open-source implementation of the Thread networking protocol.
 * [OpenThread Border Router ★ 588 ⧗ 0](https://github.com/openthread/borderrouter) - An open source border router, built to work with OpenThread.
-* * [PQMesh](https://github.com/nazeeh111/PQMesh) - Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread, in JavaScript and Python.
+* [PQMesh](https://github.com/nazeeh111/PQMesh) - Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread, in JavaScript and Python.
 
 ### Others
 
