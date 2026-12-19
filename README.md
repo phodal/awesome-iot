@@ -504,6 +504,8 @@ for embedded systems (IoT in mind).
 * [LoRaPI ★ 136 ⧗ 31](https://github.com/hallard/LoRasPI) - Raspberry PI Lora Gateway/Node for RFM92/95/96/98/69HCW Modules.
 * [LowCostLoRaGw ★ 750 ⧗ 4](https://github.com/CongducPham/LowCostLoRaGw) - Low-cost LoRa IoT & gateway with SX1272/76, Raspberry and Arduino.
 
+* [Meshtastic](https://github.com/meshtastic/firmware) - Open-source LoRa mesh networking firmware for off-grid communication.
+
 ### OSGP
 
 
