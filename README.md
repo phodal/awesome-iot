@@ -357,6 +357,7 @@ Layered architecture of JTAG interface and TAP support
 * [Tessel](https://tessel.io/) - Tessel is a completely open source and community-driven IoT and robotics development. platform.
 * [Wemos](http://www.wemos.cc) - Very-cheap firmware based on ESP8266 wifi-soc.
 * [Widora ★ 173 ⧗ 21](https://github.com/widora/openwrt_widora) - Widora is open source WiFi development hardware prototype with sound card based on MT7688A running [OpenWrt](https://github.com/openwrt/openwrt).
+* [Onion Ring](https://github.com/oniondas/Onion-Ring) - Open source smart ring design with schematics, PCB files, firmware, mechanical CAD and simulations; verified in simulation with physical measurements planned.
 
 ## Home Automation
 
