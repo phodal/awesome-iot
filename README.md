@@ -382,6 +382,7 @@ Layered architecture of JTAG interface and TAP support
 * [Tapo](https://github.com/mihai-dinculescu/tapo) - Rust API, Python API, and MCP Server for TP-Link Tapo smart devices.
 * [Home Twin](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home in Home Assistant, drawn over a photo of the plan or read from it by AI, with lights, doors, curtains, climate and sensors shown live where they are.
 * [Lumen](https://github.com/ozeranskii/Lumen) - Native Mac app that controls Matter lights directly over Thread or Wi-Fi, without the Home app or a vendor cloud.
+* [aumrie](https://github.com/darg-labs/aumrie) - Fridge and pantry inventory from a camera and a local vision-language model, published to Home Assistant through MQTT discovery as sensors and a take/put event entity. Early prototype; its perception is not yet evaluated against human-checked labels.
 
 ## IDE
 
