@@ -258,6 +258,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [ThingBoot](https://github.com/ThingBoot) - AI + physical world open IoT ecosystem: free device SDKs for ESP-IDF/Arduino/STM32 with MQTT, OTA and Mesh support, a self-hostable cloud platform, and MCP-native AI device control (natural language to real devices). [(Docs)](https://thingboot.com)
 * [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA and industrial monitoring in a single Rust binary: Modbus TCP, OPC UA, S7, EtherNet/IP, DNP3 and BACnet/IP drivers, embedded MQTT broker, SQLite historian, dashboards and alarms.
 * [Pinscope](https://pinscope.dev/) - Hosted IoT fleet monitoring and remote access, with device logs, crash reports, and OTA updates. Features and availability vary by device.
+* [MQTT Control RS](https://mqtt-control-rs.pages.dev/) - Rust-based MQTT automation environment for desktops and single-board computers, featuring node-based flows, visual block scripting, sandboxed Lua, finite state machines and rule matrices; native step-through debugging with live execution highlighting; simultaneous multi-broker connections, a built-in MQTT broker, local and web-based HMI dashboards, and time-series analytics.
 
 ## IoT Clouds
 
