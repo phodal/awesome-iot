@@ -258,6 +258,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [ThingBoot](https://github.com/ThingBoot) - AI + physical world open IoT ecosystem: free device SDKs for ESP-IDF/Arduino/STM32 with MQTT, OTA and Mesh support, a self-hostable cloud platform, and MCP-native AI device control (natural language to real devices). [(Docs)](https://thingboot.com)
 * [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA and industrial monitoring in a single Rust binary: Modbus TCP, OPC UA, S7, EtherNet/IP, DNP3 and BACnet/IP drivers, embedded MQTT broker, SQLite historian, dashboards and alarms.
 * [Pinscope](https://pinscope.dev/) - Hosted IoT fleet monitoring and remote access, with device logs, crash reports, and OTA updates. Features and availability vary by device.
+* [Cloud-Agentic-IoT](https://github.com/CloudArchitect101/Cloud-Agentic-IoT) - Open-source reference build linking ESP32 boards, AWS IoT Core and Salesforce: temperature alerts open Cases, a desk gauge shows the open queue, and Agentforce agents answer from live readings. One-run install and uninstall, MIT code.
 
 ## IoT Clouds
 
