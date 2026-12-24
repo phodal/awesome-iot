@@ -589,6 +589,7 @@ for embedded systems (IoT in mind).
 * [LibreDB Studio](https://github.com/libredb/libredb-studio) - Open source web database IDE that also reads industrial and IoT sources, read-only: MQTT 5.0 topic trees, Sparkplug B namespaces, OPC UA address spaces, Modbus TCP registers, MTConnect agents and SNMP devices.
 * [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Infers a USB gadget's protocol from a vendor-app capture and generates a pyusb driver.
 * [SerialSpan](https://github.com/eleree/SerialSpan) - Self-hosted, browser-based remote serial debugging for trusted networks (beta), with host approval, server relay, and experimental WebRTC direct transport.
+* [εmul](https://github.com/ChernihivPolytechnicNationalUniversity/emul) - Open-source browser simulator for testing STM32, Arduino and PIC firmware together with the sensors, displays and circuit wired to the board, before the hardware exists.
 
 ## Voice
 
