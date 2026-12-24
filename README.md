@@ -527,6 +527,7 @@ for embedded systems (IoT in mind).
 ### Modbus
 
 * [aem-modbus-simulator ★ 3 ⧗ 0](https://github.com/leaberg69/aem-modbus-simulator) - Open-source Modbus RTU/TCP slave simulator for the LRI AEM-60DC8 industrial DC monitor. Mirrors 147 holding registers, supports six baudrates (4,800–115,200), TCP and Serial modes. Useful for SCADA/PLC integration testing without physical hardware.
+* **[ProtoForge ★ 361 ⧗ 1](https://github.com/suoten/ProtoForge)** - MIT-licensed zero-hardware industrial protocol simulator (39 protocols incl. Modbus TCP/RTU, OPC UA, Siemens S7, IEC 104, DNP3) for testing SCADA/HMI/gateways and CI without physical PLCs; 138+ device templates, 9 fault injections, record & replay.
 * [pymodbus ★ 2825 ⧗ 100](https://github.com/pymodbus-dev/pymodbus) - A full Modbus protocol implementation for Python, supporting RTU, TCP, ASCII over serial and network transports.
 * [libmodbus ★ 4317 ⧗ 50](https://github.com/stephane/libmodbus) - A Modbus library for Linux, Mac OS, FreeBSD, QNX and Windows, written in C.
 
