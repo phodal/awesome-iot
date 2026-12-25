@@ -394,6 +394,7 @@ Layered architecture of JTAG interface and TAP support
 * **[AirSim ★ 18687 ⧗ 1](https://github.com/Microsoft/AirSim)** -  is a simulator for drones (and soon other vehicles) built on Unreal Engine.
 * **[artoo ★ 1536 ⧗ 0](https://github.com/hybridgroup/artoo)** - Ruby framework for robotics and the Internet of Things.
 * **[hubot ★ 16797 ⧗ 0](https://github.com/github/hubot)** - A customizable life embetterment robot.
+* [itwalks](https://github.com/abdumutalipabay0/itwalks) - Skill for coding agents that searches for a walking gait for small servo robots in a MuJoCo simulation and writes the program for an Arduino, ESP32 or Raspberry Pi Pico. Simulation only; nobody has built one of the robots yet.
 
 ## Others
 
