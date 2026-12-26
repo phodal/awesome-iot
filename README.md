@@ -396,6 +396,7 @@ Layered architecture of JTAG interface and TAP support
 * **[artoo ★ 1536 ⧗ 0](https://github.com/hybridgroup/artoo)** - Ruby framework for robotics and the Internet of Things.
 * **[hubot ★ 16797 ⧗ 0](https://github.com/github/hubot)** - A customizable life embetterment robot.
 * [itwalks](https://github.com/abdumutalipabay0/itwalks) - Skill for coding agents that searches for a walking gait for small servo robots in a MuJoCo simulation and writes the program for an Arduino, ESP32 or Raspberry Pi Pico. Simulation only; nobody has built one of the robots yet.
+* [rstream](https://rstream.io/physical-ai) - Adaptive video for robot teleoperation. The onboard producer adjusts the bitrate as the uplink becomes congested, whether it streams directly to a browser or through a media server.
 
 ## Others
 
