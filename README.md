@@ -285,6 +285,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [IoTSharp](https://github.com/IoTSharp/IoTSharp) - IoTSharp is an open-source IoT platform.
 * [HydroNode](https://hydronode.tech/) - Free hosted platform for ESP32, ESP8266 and LoRaWAN sensors. Devices are flashed from the browser and take signed firmware and config updates over the air with automatic rollback. Charts, anomaly alerts, iOS and Android apps and a Home Assistant integration.
 * [ConnectMQ](https://connectmq.com/) - Managed MQTT 3.1.1 and 5.0 broker with TLS and WebSockets, no servers to run.
+* [EzDIS](https://www.ezdis.net/en) - Cloud IoT platform for OCPP 1.6J/2.0.1 EV chargers (with free online OCPP tester and Home Assistant HACS integration), Traccar-compatible GPS trackers (+2,100 models), ZKTeco ADMS time clocks, MQTT/LoRaWAN sensors, and a remote OAuth 2.1 MCP server.
 
 ## IIoT Clouds
 
