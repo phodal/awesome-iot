@@ -388,6 +388,7 @@ Layered architecture of JTAG interface and TAP support
 ## IDE
 
 * [DevIoT ★ 309 ⧗ 1](https://github.com/gepd/Deviot) - Sublime Text plugin for IoT development.
+* [Gokino](https://gokino.dev/en) - Browser-based IDE with cloud compilation, 536-part circuit simulation, and direct Chrome WebSerial flashing for Arduino, ESP32, and ESP8266.
 * **[Stino ★ 1563 ⧗ 1](https://github.com/Robot-Will/Stino)** -  is a Sublime Text plugin that provides an Arduino-like environment for editing, compiling and uploading sketches.
 
 ## Robotics
