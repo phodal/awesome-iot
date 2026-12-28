@@ -385,6 +385,7 @@ Layered architecture of JTAG interface and TAP support
 * [Home Twin](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home in Home Assistant, drawn over a photo of the plan or read from it by AI, with lights, doors, curtains, climate and sensors shown live where they are.
 * [Lumen](https://github.com/ozeranskii/Lumen) - Native Mac app that controls Matter lights directly over Thread or Wi-Fi, without the Home app or a vendor cloud.
 * [aumrie](https://github.com/darg-labs/aumrie) - Fridge and pantry inventory from a camera and a local vision-language model, published to Home Assistant through MQTT discovery as sensors and a take/put event entity. Early prototype; its perception is not yet evaluated against human-checked labels.
+* [ESP-WOL-Kit](https://github.com/methanol-dev/esp-wol-kit) - Open-source ESP8266 Telegram Wake-on-LAN bridge (BearSSL TLS 1.2) with a portable Rust/Tauri v2 Windows flasher and online WOL tools; wakes PCs behind CGNAT without port forwarding.
 
 ## IDE
 
