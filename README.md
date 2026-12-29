@@ -323,6 +323,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [t6 ★ 45 ⧗ 4](https://github.com/mathcoll/t6) - Data-first IoT platform to connect physical Objects with time-series DB and perform Data Analysis.
 * [Shifu ★ 1440 ⧗ 0](https://github.com/Edgenesis/shifu) - Shifu is a Kubernetes native IoT development framework that supports multi-protocol device access.
 * [Pentom Cloud](https://pentom.io/) - Device registry, broker, event engine, variables, commands, rules, webhooks, and REST API between firmware and applications.
+* [IoT Conduit](https://github.com/eowencc-ui/iot-conduit) - Single-binary Go gateway for industrial IoT devices that ingests MQTT, HTTP, TCP, UDP, JT/T 808, and NTRIP data and stores or forwards it.
 
 ## Toolkits Include Non-OS
 
