@@ -635,6 +635,7 @@ for embedded systems (IoT in mind).
 * [Makezine](https://makezine.com/) - DIY Projects and Ideas for Makers.
 * [Explore IoT](https://kandi.openweaver.com/explore/internet-of-things) - A search engine 🔎 tool to discover & find a curated list of popular & new IoT libraries across all languages, top authors, trending project kits, discussions, tutorials & learning resources.
 * [Will It Still Work](https://www.willitstillwork.com/) - Reference of connected devices whose cloud was switched off, what stopped, what still runs locally and which were revived, with sources.
+* [ShipAtoms ESP32 Projects](https://shipatoms.com/esp32-projects) - Catalog for exploring ESP32 projects by chip, license and project type.
 
 ### Blog
 
