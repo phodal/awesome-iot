@@ -184,6 +184,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Local, consent-first audit of what your own smart home devices send over the network, with a one-page report per device. Passive capture, no telemetry.
 * [Trustpoint](https://github.com/Trustpoint-Project/trustpoint) - MIT-licensed, open-source PKI and machine identity management platform for Industrial IoT (IIoT) and OT environments. Automates X.509 certificate enrollment, renewal and revocation, supports CA/RA operation, and integrates industrial devices through EST, CMP, SCEP and OPC UA GDS Push.
 * [Pentom](https://pentom.io/) - Device identity, authenticated MQTT and HTTPS, certificates, access policies, secure boot, and firmware integrity for connected products.
+* [MQTTWeaver](https://github.com/AbdullahZeynel/mqttweaver) - Replays recorded sensor data as an isolated MQTT network and exports packet captures with labelled attacks, for testing intrusion detection.
 
 
 ## OS
@@ -645,6 +646,7 @@ for embedded systems (IoT in mind).
 * [Makezine](https://makezine.com/) - DIY Projects and Ideas for Makers.
 * [Explore IoT](https://kandi.openweaver.com/explore/internet-of-things) - A search engine 🔎 tool to discover & find a curated list of popular & new IoT libraries across all languages, top authors, trending project kits, discussions, tutorials & learning resources.
 * [Pentom](https://pentom.io/) - IoT product development platform and journal covering device cloud, MQTT telemetry, and the stack after first blink.
+* [Will It Still Work](https://www.willitstillwork.com/) - Reference of connected devices whose cloud was switched off, what stopped, what still runs locally and which were revived, with sources.
 
 ### Blog
 
