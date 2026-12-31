@@ -414,6 +414,7 @@ for embedded systems (IoT in mind).
 * [OpenMQTTGateway](https://docs.openmqttgateway.com) - BLE, 433Mhz, LoRa to MQTT gateway with hundreds of devices supported. Integrate with Home-Assistant, OpenHAB, Jeedom, Domoticz, FHEM and many more.
 * [Smart Plantation](https://github.com/sushantkumarkhobian-lab/Smart-Plantation) - ESP32-based smart agriculture platform featuring real-time environmental monitoring, automated irrigation, crop-yield prediction, pest detection, secure sensor-data logging, and dashboard visualization.
 * [RemoteDebug ★ 641 ⧗ 11](https://github.com/JoaoLopesF/RemoteDebug) - A library to remote debug over telnet connection!
+* [IoT Visualized](https://jsa-masterchief.github.io/iot-visualized/) - Free interactive 3D pinouts for 2,500+ boards, sensors and chips with datasheet-sourced pin notes, a circuit builder that checks every wire, and in-browser Arduino, ESP32 and MicroPython simulation.
 * [rio ★ 159 ⧗ 0](https://github.com/SolidStateGroup/rio) - An open source library allowing you to create an internet connected LED wall
 * **[Sonoff-Tasmota ★ 25131 ⧗ 0](https://github.com/arendst/Sonoff-Tasmota)** - Provide ESP8266 based itead Sonoff with Web, MQTT and OTA firmware using Arduino IDE.
 * [tinyVP ★ 21 ⧗ 48](https://github.com/lyegoshin/tinyVP) - is a very small and lean hypervisor using MIPS R5 hardware VZ option
