@@ -680,6 +680,7 @@ for embedded systems (IoT in mind).
 * [TutorialSearch](https://tutorialsearch.io/browse/programming-languages/iot-systems) - Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
 * [Unpacking the Internet of Things](https://www.udemy.com/unpacking-the-internet-of-things/learn/v4/overview) - Shows use cases to help to identify possible potential for enterprise specific products.
 * [Arduino, RaspberryPi and MQTT](https://github.com/sofianinho/training/tree/master/iot) - Builds an end to end IoT application that ties together several aspects of the MQTT protocol.
+* [Collecting Stored Readings from Bluetooth Health Devices](https://shailendraram.com/blog/bluetooth-health-device-stored-readings) - Guide to syncing saved glucose readings over BLE with the Record Access Control Point, including incremental sync and bonding.
 
 ## Edge
 
