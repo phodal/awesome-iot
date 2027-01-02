@@ -113,6 +113,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [Cylon.js For Intel IoT ★ 34 ⧗ 40](https://github.com/hybridgroup/cylon-intel-iot) - is a JavaScript framework for robotics, physical computing, and the Internet of Things (IoT).
 * [Electron ★ 89 ⧗ 16](https://github.com/spark/electron) - The Electron is a tiny cellular development kit based around U-Blox's SARA U-series (3G) or G-series (2G) cellular modem module and a STM32F205 ARM Cortex M3 microcontroller.
 * **[ESP8266 Arduino Core ★ 16737 ⧗ 0](https://github.com/esp8266/Arduino)** - Arduino core for ESP8266 WiFi chip.
+* [Pentom Device SDK](https://pentom.io/) - Firmware SDK that connects hardware to Pentom Cloud with device identity, MQTT and HTTPS, events, variables, commands, configuration, diagnostics, OTA, and hardware libraries.
 
 ### Arduino
 
@@ -170,6 +171,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [HStreamDB ★ 723](https://github.com/hstreamdb/hstream) - The streaming database built for IoT data storage and real-time processing.
 * [AimDB ★ 105](https://github.com/aimdb-dev/aimdb) - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud.
 * [ReductStore ★ 592](https://github.com/reductstore/reductstore) - high-performance blob and time-series storage for industrial IoT, with edge deployment, selective replication, and efficient querying of multimodal data.
+* [Pentom Cloud](https://pentom.io/) - Stores historical device data, events, and variable state with the product so firmware, Panel, and APIs share one record.
 
 ## Security
 
@@ -181,6 +183,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [LegacyMind](https://www.legacymind.de/en/formats) - Hosted firmware analysis for IoT device makers. Upload an embedded Linux image or a Keil, IAR or GNU Arm ELF/AXF and get the SBOM with component versions, known vulnerabilities, hardening checks and embedded keys, exported as CycloneDX or SPDX. Commercial, free check for one file.
 * [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Local, consent-first audit of what your own smart home devices send over the network, with a one-page report per device. Passive capture, no telemetry.
 * [Trustpoint](https://github.com/Trustpoint-Project/trustpoint) - MIT-licensed, open-source PKI and machine identity management platform for Industrial IoT (IIoT) and OT environments. Automates X.509 certificate enrollment, renewal and revocation, supports CA/RA operation, and integrates industrial devices through EST, CMP, SCEP and OPC UA GDS Push.
+* [Pentom](https://pentom.io/) - Device identity, authenticated MQTT and HTTPS, certificates, access policies, secure boot, and firmware integrity for connected products.
 * [MQTTWeaver](https://github.com/AbdullahZeynel/mqttweaver) - Replays recorded sensor data as an isolated MQTT network and exports packet captures with labelled attacks, for testing intrusion detection.
 
 
@@ -212,6 +215,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [Tock OS ★ 6541 ⧗ 1](https://github.com/helena-project/tock) -  is an operating system designed for running multiple concurrent, mutually distrustful applications on Cortex-M based embedded platforms.
 * [trochili ★ 132 ⧗ 6](https://github.com/liuxuming/trochili) - A small RTOS optimized for the embedded/iot devices. Support Cortex M3.
 * [Zephyr ★ 17441 ⧗ 5](https://github.com/zephyrproject-rtos/zephyr) -  is a small, scalable real-time operating system for use on resource-constrained systems supporting multiple architectures.
+* [Pentom Device OS](https://pentom.io/) - Production firmware layer for Pentom hardware: hardware abstraction, connectivity, authentication, secure communication, power management, diagnostics, configuration, and OTA.
 
 ### Android Things
 
@@ -259,6 +263,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [ThingBoot](https://github.com/ThingBoot) - AI + physical world open IoT ecosystem: free device SDKs for ESP-IDF/Arduino/STM32 with MQTT, OTA and Mesh support, a self-hostable cloud platform, and MCP-native AI device control (natural language to real devices). [(Docs)](https://thingboot.com)
 * [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA and industrial monitoring in a single Rust binary: Modbus TCP, OPC UA, S7, EtherNet/IP, DNP3 and BACnet/IP drivers, embedded MQTT broker, SQLite historian, dashboards and alarms.
 * [Pinscope](https://pinscope.dev/) - Hosted IoT fleet monitoring and remote access, with device logs, crash reports, and OTA updates. Features and availability vary by device.
+* [Pentom](https://pentom.io/) - AI-native IoT product development platform covering Device SDK, cloud, Studio, hardware-aware Agent, and MCP from prototype through production.
 
 ## IoT Clouds
 
@@ -288,6 +293,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [ConnectMQ](https://connectmq.com/) - Managed MQTT 3.1.1 and 5.0 broker with TLS and WebSockets, no servers to run.
 * [EzDIS](https://www.ezdis.net/en) - Cloud IoT platform for OCPP 1.6J/2.0.1 EV chargers (with free online OCPP tester and Home Assistant HACS integration), Traccar-compatible GPS trackers (+2,100 models), ZKTeco ADMS time clocks, MQTT/LoRaWAN sensors, and a remote OAuth 2.1 MCP server.
 * [SimpleOTA](https://simpleota.com) - Managed cloud service for ESP32 OTA updates with canary or percentage rollouts, signed firmware, and automatic rollback. A free plan is available.
+* [Pentom Cloud](https://pentom.io/) - Device cloud with registry, MQTT communication, events, variables, commands, storage, rules, APIs, webhooks, and OTA on supported hardware.
 
 ## IIoT Clouds
 
@@ -298,6 +304,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [Thingworx](https://www.thingworx.com/platforms/industrial-connectivity/) - Industrial IoT cloud.
 * [Voice of the Machine](http://www.parker.com/portal/site/PARKER/menuitem.17c8315d31f057bc86a6c3544256d1ca/?vgnextoid=244744e25684b510VgnVCM100000e6651dacRCRD&vgnextchannel=9f45216358d55510VgnVCM100000e6651dacRCRD&vgnextfmt=) - Industrial IoT cloud (by Parker Hannifin, based on Exosite).
 * [ForestHub](https://foresthub.ai) - Edge AI agent platform; its open-source runtime [edge-agents](https://github.com/ForestHubAI/edge-agents) runs AI agents offline on Linux edge gateways with local SLMs, cloud LLMs and MQTT as first-class nodes.
+* [Pentom](https://pentom.io/) - IoT cloud for connected products: fleet health, firmware channels, connectivity management, and manufacturing provisioning.
 
 ## APIs
 
@@ -307,6 +314,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [Vedika API](https://vedika.io) - Vedic astrology API with AI chatbot for IoT displays, smart mirrors, and embedded dashboards. Provides birth charts, daily horoscopes, panchang, and muhurta calculations.
 * [Superhighway](https://superhighway.walls.sh/guides/manufacturing-research-agent) - Live web search API for AI agents. Build a Python agent that researches manufacturing markets, IIoT landscapes, OEE benchmarks, and supply chain trends. Pay-per-call with USDC via x402.
 * [MatterCatalog](https://mattercatalog.com/developers) - Free JSON API and read-only MCP server for Matter smart home products, with CSA certificate IDs, certification dates, networks and platforms.
+* [Pentom MCP and APIs](https://pentom.io/mcp/) - REST, MQTT, and MCP interfaces that expose projects, devices, firmware, and device operations to apps and AI assistants with Panel permissions.
 
 ## Middleware
 
@@ -315,6 +323,7 @@ This libraries allows to work with the GPIO port for various boards like Raspber
 * [OpenIoT ★ 472 ⧗ 0](https://github.com/OpenIotOrg/openiot) - The OpenIoT middleware infrastructure will support flexible configuration and deployment of algorithms for collection
 * [t6 ★ 45 ⧗ 4](https://github.com/mathcoll/t6) - Data-first IoT platform to connect physical Objects with time-series DB and perform Data Analysis.
 * [Shifu ★ 1440 ⧗ 0](https://github.com/Edgenesis/shifu) - Shifu is a Kubernetes native IoT development framework that supports multi-protocol device access.
+* [Pentom Cloud](https://pentom.io/) - Device registry, broker, event engine, variables, commands, rules, webhooks, and REST API between firmware and applications.
 * [IoT Conduit](https://github.com/eowencc-ui/iot-conduit) - Single-binary Go gateway for industrial IoT devices that ingests MQTT, HTTP, TCP, UDP, JT/T 808, and NTRIP data and stores or forwards it.
 
 ## Toolkits Include Non-OS
@@ -339,6 +348,7 @@ Layered architecture of JTAG interface and TAP support
 
 ## Real-time Data
 
+* [Pentom](https://pentom.io/) - Live device events, variables, logs, and Koalive pin monitoring for connected prototypes and products.
 
 ## Hardware
 
@@ -393,6 +403,7 @@ Layered architecture of JTAG interface and TAP support
 
 * [DevIoT ★ 309 ⧗ 1](https://github.com/gepd/Deviot) - Sublime Text plugin for IoT development.
 * **[Stino ★ 1563 ⧗ 1](https://github.com/Robot-Will/Stino)** -  is a Sublime Text plugin that provides an Arduino-like environment for editing, compiling and uploading sketches.
+* [Pentom Studio](https://pentom.io/studio/) - Browser firmware environment with editor, compile, flash, serial monitor, Koalive, and OTA, plus CLI and VS Code workflows.
 
 ## Robotics
 
@@ -598,6 +609,7 @@ for embedded systems (IoT in mind).
 * [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Infers a USB gadget's protocol from a vendor-app capture and generates a pyusb driver.
 * [SerialSpan](https://github.com/eleree/SerialSpan) - Self-hosted, browser-based remote serial debugging for trusted networks (beta), with host approval, server relay, and experimental WebRTC direct transport.
 * [εmul](https://github.com/ChernihivPolytechnicNationalUniversity/emul) - Open-source browser simulator for testing STM32, Arduino and PIC firmware together with the sensors, displays and circuit wired to the board, before the hardware exists.
+* [Pentom Studio](https://pentom.io/studio/) - Compile, flash, serial, Koalive, and OTA tools for IoT firmware, kept separate from the Panel that runs projects and devices.
 
 ## Voice
 
@@ -636,6 +648,7 @@ for embedded systems (IoT in mind).
 * [Instructables - tech](http://www.instructables.com/tag/type-id/category-technology/) - Explore the Biggest How To and DIY community where people make and share inspiring, entertaining, and useful projects, recipes, and hacks.
 * [Makezine](https://makezine.com/) - DIY Projects and Ideas for Makers.
 * [Explore IoT](https://kandi.openweaver.com/explore/internet-of-things) - A search engine 🔎 tool to discover & find a curated list of popular & new IoT libraries across all languages, top authors, trending project kits, discussions, tutorials & learning resources.
+* [Pentom](https://pentom.io/) - IoT product development platform and journal covering device cloud, MQTT telemetry, and the stack after first blink.
 * [Will It Still Work](https://www.willitstillwork.com/) - Reference of connected devices whose cloud was switched off, what stopped, what still runs locally and which were revived, with sources.
 * [ShipAtoms ESP32 Projects](https://shipatoms.com/esp32-projects) - Catalog for exploring ESP32 projects by chip, license and project type.
 
@@ -651,6 +664,7 @@ for embedded systems (IoT in mind).
 * [唯笑志在-ServerSuperIO](http://www.cnblogs.com/lsjwq/) - None
 * [Bosch ConnectedWorld Blog](https://blog.bosch-si.com/) - IoT articles from the world of Bosch.
 * [IoT for All](https://www.iotforall.com/) - High-quality IoT content, resources, and news.
+* [Pentom](https://pentom.io/blog/) - Firmware notes on device cloud, MQTT versus HTTP telemetry, and the IoT stack after first blink.
 
 ### Group
 
@@ -687,6 +701,7 @@ for embedded systems (IoT in mind).
 * **[AREG SDK ★ 372 ⧗ 0](https://github.com/aregtech/areg-sdk)** - AREG SDK is a developer-friendly, an interface-centric real-time asynchronous communication engine to enable distributed- and [mist-computing](https://csrc.nist.gov/publications/detail/sp/500-325/final), where connected Things interact and provide services, as if they act like thin distributed servers.
 * [Eden ★ 55 ⧗ 0](https://github.com/lf-edge/eden) - CLI for Edge Virtualization Engine (EVE)
 * [Project Flogo ★ 2481 ⧗ 0](https://github.com/TIBCOSoftware/flogo) - is an Open Source Framework for IoT Edge Apps & Integration.
+* [Pentom Device OS](https://pentom.io/) - Device-side runtime for connectivity, local diagnostics, OTA, and AIoT inference on Pentom and supported hardware.
 
 ## AI
 
@@ -694,6 +709,7 @@ for embedded systems (IoT in mind).
 * [Genesis 2](https://github.com/larionovavi-stack/genesis2-cascade-moe) - Cascade MoE neural network for IoT edge deployments. CPU-only inference (18ms), no GPU required, patented architecture with zero catastrophic forgetting.
 * [CosmoEdge](https://github.com/cosmo-wander-ai/cosmo-edge) - Production-oriented C++ edge video AI engine that connects RTSP streams to CV/VLM inference, visual orchestration, alarms, and MQTT/webhook events on Sophon and Rockchip NPUs.
 * [platformio.mcp](https://github.com/powerdragonfire/platformio.mcp) - MCP server that gives AI coding agents hands on embedded hardware through PlatformIO: build, flash, serial monitor, crash backtrace decoding, firmware size reports, unit tests and static analysis for ESP32, Arduino, STM32, RP2040 and other boards.
+* [Pentom Agent](https://pentom.io/) - Hardware-aware AI for IoT products: wiring, firmware, debugging, cloud configuration, fleet operations, and AIoT model lifecycle.
 
 ## Analytics
 
@@ -701,6 +717,7 @@ for embedded systems (IoT in mind).
 * **[Netdata ★ 82068 ⧗ 0](https://github.com/netdata/netdata)** - Distributed observability that runs the same agent on servers, IoT devices and edge gateways, with per-second metrics, logs, alerts and machine learning anomaly detection.
 * **[Piwik ★ 22134 ⧗ 0](https://github.com/piwik/piwik)** - Piwik is the leading Free/Libre open analytics platform.
 * [Samsara ★ 149 ⧗ 1](https://github.com/samsara/samsara) - is a real-time analytics platform.
+* [Pentom](https://pentom.io/) - Historical device data, querying, and operational analytics for connected products, with fleet health and AIoT monitoring.
 
 ## Digital Twins
 
