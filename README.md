@@ -459,6 +459,7 @@ for embedded systems (IoT in mind).
 * [HiveMQ](https://github.com/hivemq) - a MQTT broker and MQTT client in Java.
 * [Homie for ESP8266 ★ 1375 ⧗ 1](https://github.com/marvinroger/homie-esp8266) - An Arduino for ESP8266 implementation of Homie, an MQTT convention for the IoT.
 * [Java mqtt-client ★ 1274 ⧗ 2](https://github.com/fusesource/mqtt-client) - A Java MQTT Client.
+* [JMQX](https://github.com/lcwSeven/jmqx) - Distributed MQTT 3.1.1 and 5.0 broker in Java 25 with embedded persistence, Multi-Raft clustering, a SQL rule engine, live log tracing, and a built-in web console.
 * [LightMQTT ★ 46 ⧗ 11](https://github.com/PasiSalenius/LightMQTT) - is a lightweight MQTT client, written in Swift.
 * [moquette ★ 2460 ⧗ 2](https://github.com/moquette-io/moquette) - Java MQTT lightweight broker.
 * [Mosquitto ★ 11606 ⧗ 0](https://github.com/eclipse/mosquitto) - An Open Source MQTT v3.1/v3.1.1 Broker.
